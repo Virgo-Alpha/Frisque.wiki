@@ -1,5 +1,3 @@
-# Testing the Application
-
 Our project uses `pytest` for automated backend testing and an interactive playground for debugging individual AI agents.
 
 ## Running the Django Unit & Integration Tests
