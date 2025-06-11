@@ -1,5 +1,3 @@
-# Platform Key Features
-
 This document outlines the core features of the Frisque platform, organized by their development phase.
 
 ## Core Features (MVP)
