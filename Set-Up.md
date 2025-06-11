@@ -1,5 +1,3 @@
-# Development Environment Set up
-
 This guide provides the complete steps to set up the Frisque development environment on your local machine. The project is fully containerized using [Docker](https://docs.docker.com/engine/install/) to ensure consistency across all developers.
 
 ## Prerequisites
