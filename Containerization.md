@@ -1,5 +1,3 @@
-# Containerization Strategy
-
 To ensure a consistent, reliable, and easy-to-manage development environment, the entire Frisque application is containerized using **Docker** and orchestrated with **Docker Compose**. This means you can get the entire backend stack running with a single command, without having to manually install a database or other services on your local machine.
 
 ## What is Containerization?
