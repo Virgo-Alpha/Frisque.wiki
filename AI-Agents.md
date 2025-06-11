@@ -1,5 +1,3 @@
-# The AI Agent Architecture
-
 The intelligence of the Frisque platform comes from its multi-agent system. Instead of a single, monolithic AI, we use a collection of specialized AI agents that collaborate to perform complex due diligence tasks. This system is built using **Google's Agent Development Kit (ADK)**.
 
 ## The "Master & Specialist" Model
