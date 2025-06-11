@@ -13,7 +13,7 @@ This Wiki contains all the documentation for the Frisque project, from high-leve
 
 ### Development Phases
 * [Phase 0: Project Setup & Core Infrastructure](<Phase-0>)
-* [Phase 1: Core Agentic Scan Flow (MVP)](<Phase-1-:-MVP>)
+* [Phase 1: MVP](<Phase-1-:-MVP>)
 * [Phase 2: Enhanced Analysis & User Experience](<Phase-2>)
 
 ---
